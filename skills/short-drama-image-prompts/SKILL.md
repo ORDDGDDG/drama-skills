@@ -34,6 +34,7 @@ license: MIT
 - 阶段边界与规则分级：[阶段规则](references/stage-contract.md)
 - 通用编写顺序、角色/场景/道具板式、字迹规则、视觉定调图与英文正例：[美术设定图与视觉定调指南](references/sheet-prompt-guide.md)
 - 换装与分视角状态图、局部改图精简写法与自然语言修订：[换装状态图与局部改图指南](references/variants-and-edits.md)
+- 目标生图模型为 Nano Banana / Nano Banana Pro 时的参考图用法与正文写法：[Nano Banana 图片提示词写法](references/nano-banana.md)
 
 ## 完成与投产
 

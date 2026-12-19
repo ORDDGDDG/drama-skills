@@ -41,6 +41,7 @@ license: MIT
 - 生成素材、《剪辑单.md》与整集成片切点接缝核查、六档分流与试拍调优：[成片看片与返工分流指南](references/generated-media.md)
 - 套路重复诊断（区分连戏吃书）、金句放行与返修引导：[去套路与反模板改法](references/anti-template-repair.md)
 - 本阶段职责边界与阻断级规则总表：[审查阶段职责与规则](references/stage-contract.md)
+- 带货剧情广告的宣称合规、画面合规与转化结构（题材为带货时追加）：[带货广告合规与转化核查清单](references/rubric-ecommerce-ad.md)
 
 ## 工作流
 
